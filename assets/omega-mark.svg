@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <title>Omega satellite beam</title>
+  <defs>
+    <linearGradient id="gold" x1="16" y1="12" x2="53" y2="59" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#da9b3c"/>
+      <stop offset=".31" stop-color="#fff2b4"/>
+      <stop offset=".46" stop-color="#ffe08b"/>
+      <stop offset=".68" stop-color="#c9852b"/>
+      <stop offset="1" stop-color="#ffe2a0"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-24 35 32)">
+    <path fill="none" stroke="#dca852" stroke-width="3" d="M18 27h32"/>
+    <path fill="url(#gold)" d="M7 20h13v14H7l-2-2V22zm43 0h13l2 2v10l-2 2H50zM31 16h8l6 6v11l-6 6h-8l-6-6V22z"/>
+    <path fill="#fff1b9" fill-opacity=".86" d="M8 21h11v1H7zm43 0h11l1 1H51zm-20-4h8l4 4h-2l-3-3h-6l-5 5v-2z"/>
+    <path fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-width="3.8" d="M27 45q8 7 16 0M20 51q15 13 30 0"/>
+  </g>
+</svg>

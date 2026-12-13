@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://areiosdefense.github.io/omega-lrs-site/</loc>
+    <image:image>
+      <image:loc>https://areiosdefense.github.io/omega-lrs-site/assets/orbit-hero.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://areiosdefense.github.io/omega-lrs-site/hardware/</loc>
+    <image:image>
+      <image:loc>https://areiosdefense.github.io/omega-lrs-site/assets/omega-qx7.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://areiosdefense.github.io/omega-lrs-site/mission-portal/</loc>
+    <image:image>
+      <image:loc>https://areiosdefense.github.io/omega-lrs-site/assets/portal-overview.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://areiosdefense.github.io/omega-lrs-site/assets/portal-link.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://areiosdefense.github.io/omega-lrs-site/assets/portal-vleo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://areiosdefense.github.io/omega-lrs-site/assets/portal-ble.webp</image:loc>
+    </image:image>
+  </url>
+</urlset>

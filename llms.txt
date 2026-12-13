@@ -1,0 +1,17 @@
+# Omega Long Range System
+
+> Omega is a LoRa/FSK command and telemetry system for remotely operated vehicles, with board-specific firmware and a web diagnostics portal.
+
+The supported SX127x radio link provides authenticated control and two-way telemetry. Firmware and interface availability vary by board. The portal shows host-simulator readings and provides Bluetooth maintenance on compatible devices. The product roadmap covers aircraft, rovers and surface boats. A complete ground-control station, the broader OWL mission integration and vehicle-specific performance qualification remain in development.
+
+## Project pages
+
+- [System overview](https://areiosdefense.github.io/omega-lrs-site/): How the radio link, control channels and telemetry fit together.
+- [Hardware and firmware](https://areiosdefense.github.io/omega-lrs-site/hardware/): Supported radio families, development targets and controller interfaces.
+- [Mission portal](https://areiosdefense.github.io/omega-lrs-site/mission-portal/): Captures of the simulator overview, link diagnostics, Doppler view and Bluetooth maintenance screen.
+
+## Contact
+
+- [Akita Labs Inc.](https://akitalabs.ca/)
+- [info@akitalabs.ca](mailto:info@akitalabs.ca)
+- 4551 Zimmerman Avenue, Niagara Falls, ON, Canada

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f19">
+  <link rel="icon" href="../assets/omega-favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <title>Omega Radio Hardware | SX127x, SX1262 and SX1280</title>
+  <meta name="description" content="Compare Omega radio boards and firmware profiles for SX127x, SX1262 and SX1280, including TTGO LoRa and Heltec Wireless Tracker targets.">
+  <meta name="keywords" content="Omega radio hardware, LoRa firmware, SX127x, SX1262, SX1280, TTGO LoRa, Heltec Wireless Tracker">
+  <meta name="author" content="Akita Labs Inc.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Omega Radio Hardware | SX127x, SX1262 and SX1280">
+  <meta name="twitter:description" content="Compare Omega radio boards and firmware profiles for SX127x, SX1262 and SX1280, including TTGO LoRa and Heltec Wireless Tracker targets.">
+  <meta name="twitter:image" content="https://areiosdefense.github.io/omega-lrs-site/assets/omega-orbit-social.jpg">
+  <meta name="twitter:image:alt" content="Omega&#x27;s gold satellite-beam logo and wordmark beside an illustration of a satellite above Earth">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omega Long Range System">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:title" content="Omega Radio Hardware | SX127x, SX1262 and SX1280">
+  <meta property="og:description" content="Compare Omega radio boards and firmware profiles for SX127x, SX1262 and SX1280, including TTGO LoRa and Heltec Wireless Tracker targets.">
+  <meta property="og:url" content="https://areiosdefense.github.io/omega-lrs-site/hardware/">
+  <meta property="og:image" content="https://areiosdefense.github.io/omega-lrs-site/assets/omega-orbit-social.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Omega&#x27;s gold satellite-beam logo and wordmark beside an illustration of a satellite above Earth">
+  <link rel="canonical" href="https://areiosdefense.github.io/omega-lrs-site/hardware/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://akitalabs.ca/#organization", "name": "Akita Labs Inc.", "url": "https://akitalabs.ca/", "email": "info@akitalabs.ca", "address": {"@type": "PostalAddress", "streetAddress": "4551 Zimmerman Avenue", "addressLocality": "Niagara Falls", "addressRegion": "ON", "addressCountry": "CA"}}, {"@type": "WebSite", "@id": "https://areiosdefense.github.io/omega-lrs-site/#website", "name": "Omega Long Range System", "url": "https://areiosdefense.github.io/omega-lrs-site/", "inLanguage": "en-CA", "publisher": {"@id": "https://akitalabs.ca/#organization"}}, {"@type": "SoftwareSourceCode", "@id": "https://areiosdefense.github.io/omega-lrs-site/#omega", "name": "Omega Long Range System", "alternateName": "Omega LRS", "url": "https://areiosdefense.github.io/omega-lrs-site/", "description": "Omega is a LoRa and FSK radio system for remotely operated vehicles, with two-way telemetry, authenticated control frames and a browser-based diagnostics portal.", "image": "https://areiosdefense.github.io/omega-lrs-site/assets/omega-mark.svg", "publisher": {"@id": "https://akitalabs.ca/#organization"}}, {"@type": "WebPage", "@id": "https://areiosdefense.github.io/omega-lrs-site/hardware/#webpage", "name": "Omega radio hardware", "url": "https://areiosdefense.github.io/omega-lrs-site/hardware/", "description": "Compare Omega radio boards and firmware profiles for SX127x, SX1262 and SX1280, including TTGO LoRa and Heltec Wireless Tracker targets.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://areiosdefense.github.io/omega-lrs-site/#website"}, "about": {"@id": "https://areiosdefense.github.io/omega-lrs-site/#omega"}, "image": ["https://areiosdefense.github.io/omega-lrs-site/assets/omega-qx7.webp"]}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="../" class="wordmark">
+        <img src="../assets/omega-mark.svg" width="48" height="48" alt="">
+        <span>Omega</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../#system">System</a>
+        <a href="../hardware/" aria-current="page">Hardware</a>
+        <a href="../mission-portal/">Mission portal</a>
+      </nav>
+      <a class="button header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="wrap sub-hero hardware-hero" aria-labelledby="hardware-title">
+      <div>
+        <h1 id="hardware-title">Radio boards and firmware</h1>
+        <p class="lead">Omega supports selected transmitter and receiver boards. The radio chip, band, board revision and firmware profile determine which features are available.</p>
+        <a class="button primary" href="#radio-support">Compare radio families <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hardware-photo">
+        <img src="../assets/omega-qx7.webp" width="710" height="985" fetchpriority="high" alt="Omega transmitter prototype in a QX7 module bay, with its OLED displaying link quality and signal strength">
+        <figcaption>Omega QX7 transmitter prototype · Project photograph</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap section section-border" id="radio-support" aria-labelledby="radio-title">
+      <div class="section-heading">
+        <h2 id="radio-title">Radio families</h2>
+      </div>
+      <div class="radio-list">
+        <article>
+          <h3>SX127x</h3>
+          <p class="status">Supported LoRa / FSK path</p>
+          <p>The primary Omega air-link implementation. Board examples include TTGO LoRa OLED models in 433 MHz or 868/915 MHz variants, depending on the target.</p>
+        </article>
+        <article>
+          <h3>SX1262</h3>
+          <p class="status">Board targets available</p>
+          <p>Heltec Wireless Tracker V1.1 and V2 have full firmware build targets. Radio frequency qualification remains open.</p>
+        </article>
+        <article>
+          <h3>SX1280</h3>
+          <p class="status">2.4 GHz development</p>
+          <p>Omega firmware can be flashed to selected ExpressLRS-class receivers, and a matching reference transmitter builds. Over-the-air and installed failsafe qualification remain open.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section section-border" id="interfaces" aria-labelledby="interfaces-title">
+      <div class="section-heading">
+        <h2 id="interfaces-title">Firmware profiles and interfaces</h2>
+      </div>
+      <div class="roadmap-grid">
+        <div>
+          <h3>Full firmware builds</h3>
+          <p>Selected boards support transmitter and receiver firmware, an OLED channel monitor and telemetry viewer, a Bluetooth MSP bridge, and over-the-air firmware updates.</p>
+        </div>
+        <div>
+          <h3>Slim receiver builds</h3>
+          <p>Slim builds omit the display and Bluetooth features. ESP8285 nano receivers use PlatformIO for their development profile.</p>
+        </div>
+        <div>
+          <h3>Vehicle controller connections</h3>
+          <p>Receiver outputs include CRSF, SBUS with SmartPort, FPort and MSP. Match the firmware profile and wiring to the receiver and controller you plan to use.</p>
+        </div>
+        <div>
+          <h3>ExpressLRS compatibility</h3>
+          <p>Selected ExpressLRS-class receivers can run Omega firmware. A receiver flashed with Omega uses the Omega radio protocol and pairs with a compatible Omega transmitter.</p>
+        </div>
+      </div>
+      <a class="button outline" href="../mission-portal/#ble">See Bluetooth maintenance <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Contact Akita Labs</h2>
+        <p>Tell us about your vehicle platform, hardware, or integration plans.</p>
+        <a class="button primary" href="mailto:info@akitalabs.ca?subject=Omega%20project%20enquiry">Email Akita Labs <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="contact-details">
+        <a class="footer-company" href="https://akitalabs.ca/">Akita Labs Inc. <span aria-hidden="true">↗</span></a>
+        <address>4551 Zimmerman Avenue<br>Niagara Falls, ON, Canada</address>
+        <a href="mailto:info@akitalabs.ca">info@akitalabs.ca</a>
+        <a href="https://akitalabs.ca/">akitalabs.ca</a>
+      </div>
+    </div>
+    <div class="wrap footer-bar">
+      <a href="../" class="wordmark">
+        <img src="../assets/omega-mark.svg" width="48" height="48" alt="">
+        <span>Omega</span>
+      </a>
+      <nav aria-label="Footer navigation">
+        <a href="../#system">System</a>
+        <a href="../hardware/">Hardware</a>
+        <a href="../mission-portal/">Mission portal</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

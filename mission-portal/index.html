@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080f19">
+  <link rel="icon" href="../assets/omega-favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <title>Omega Mission Portal | Link Diagnostics and BLE</title>
+  <meta name="description" content="See real Omega mission portal screenshots for simulated radio link diagnostics and VLEO Doppler, plus the Bluetooth telemetry and firmware update interface.">
+  <meta name="keywords" content="Omega mission portal, radio link diagnostics, C2 telemetry, VLEO Doppler, Bluetooth firmware updates">
+  <meta name="author" content="Akita Labs Inc.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Omega Mission Portal | Link Diagnostics and BLE">
+  <meta name="twitter:description" content="See real Omega mission portal screenshots for simulated radio link diagnostics and VLEO Doppler, plus the Bluetooth telemetry and firmware update interface.">
+  <meta name="twitter:image" content="https://areiosdefense.github.io/omega-lrs-site/assets/omega-orbit-social.jpg">
+  <meta name="twitter:image:alt" content="Omega&#x27;s gold satellite-beam logo and wordmark beside an illustration of a satellite above Earth">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omega Long Range System">
+  <meta property="og:locale" content="en_CA">
+  <meta property="og:title" content="Omega Mission Portal | Link Diagnostics and BLE">
+  <meta property="og:description" content="See real Omega mission portal screenshots for simulated radio link diagnostics and VLEO Doppler, plus the Bluetooth telemetry and firmware update interface.">
+  <meta property="og:url" content="https://areiosdefense.github.io/omega-lrs-site/mission-portal/">
+  <meta property="og:image" content="https://areiosdefense.github.io/omega-lrs-site/assets/omega-orbit-social.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Omega&#x27;s gold satellite-beam logo and wordmark beside an illustration of a satellite above Earth">
+  <link rel="canonical" href="https://areiosdefense.github.io/omega-lrs-site/mission-portal/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://akitalabs.ca/#organization", "name": "Akita Labs Inc.", "url": "https://akitalabs.ca/", "email": "info@akitalabs.ca", "address": {"@type": "PostalAddress", "streetAddress": "4551 Zimmerman Avenue", "addressLocality": "Niagara Falls", "addressRegion": "ON", "addressCountry": "CA"}}, {"@type": "WebSite", "@id": "https://areiosdefense.github.io/omega-lrs-site/#website", "name": "Omega Long Range System", "url": "https://areiosdefense.github.io/omega-lrs-site/", "inLanguage": "en-CA", "publisher": {"@id": "https://akitalabs.ca/#organization"}}, {"@type": "SoftwareSourceCode", "@id": "https://areiosdefense.github.io/omega-lrs-site/#omega", "name": "Omega Long Range System", "alternateName": "Omega LRS", "url": "https://areiosdefense.github.io/omega-lrs-site/", "description": "Omega is a LoRa and FSK radio system for remotely operated vehicles, with two-way telemetry, authenticated control frames and a browser-based diagnostics portal.", "image": "https://areiosdefense.github.io/omega-lrs-site/assets/omega-mark.svg", "publisher": {"@id": "https://akitalabs.ca/#organization"}}, {"@type": "WebPage", "@id": "https://areiosdefense.github.io/omega-lrs-site/mission-portal/#webpage", "name": "Omega mission portal", "url": "https://areiosdefense.github.io/omega-lrs-site/mission-portal/", "description": "See real Omega mission portal screenshots for simulated radio link diagnostics and VLEO Doppler, plus the Bluetooth telemetry and firmware update interface.", "inLanguage": "en-CA", "isPartOf": {"@id": "https://areiosdefense.github.io/omega-lrs-site/#website"}, "about": {"@id": "https://areiosdefense.github.io/omega-lrs-site/mission-portal/#application"}, "image": ["https://areiosdefense.github.io/omega-lrs-site/assets/portal-overview.webp", "https://areiosdefense.github.io/omega-lrs-site/assets/portal-link.webp", "https://areiosdefense.github.io/omega-lrs-site/assets/portal-vleo.webp", "https://areiosdefense.github.io/omega-lrs-site/assets/portal-ble.webp"]}, {"@type": "SoftwareApplication", "@id": "https://areiosdefense.github.io/omega-lrs-site/mission-portal/#application", "name": "Omega Mission Portal", "url": "https://areiosdefense.github.io/omega-lrs-site/mission-portal/", "description": "See real Omega mission portal screenshots for simulated radio link diagnostics and VLEO Doppler, plus the Bluetooth telemetry and firmware update interface.", "applicationCategory": "UtilitiesApplication", "screenshot": ["https://areiosdefense.github.io/omega-lrs-site/assets/portal-overview.webp", "https://areiosdefense.github.io/omega-lrs-site/assets/portal-link.webp", "https://areiosdefense.github.io/omega-lrs-site/assets/portal-vleo.webp", "https://areiosdefense.github.io/omega-lrs-site/assets/portal-ble.webp"], "isPartOf": {"@id": "https://areiosdefense.github.io/omega-lrs-site/#omega"}}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="../" class="wordmark">
+        <img src="../assets/omega-mark.svg" width="48" height="48" alt="">
+        <span>Omega</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="../#system">System</a>
+        <a href="../hardware/">Hardware</a>
+        <a href="../mission-portal/" aria-current="page">Mission portal</a>
+      </nav>
+      <a class="button header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="wrap sub-hero portal-hero" aria-labelledby="mission-title">
+      <div>
+        <h1 id="mission-title">Radio diagnostics</h1>
+        <p class="lead">Explore the browser interface for Omega link diagnostics, host-simulated Doppler predictions, and Bluetooth maintenance on supported radios.</p>
+        <a class="button primary" href="#overview">View the screenshots <span aria-hidden="true">↓</span></a>
+      </div>
+      <nav class="portal-index" aria-label="Screenshot sections">
+        <a href="#overview">Simulator overview <span aria-hidden="true">↘</span></a>
+        <a href="#link">C2 link diagnostics <span aria-hidden="true">↘</span></a>
+        <a href="#vleo">Doppler prediction <span aria-hidden="true">↘</span></a>
+        <a href="#ble">Bluetooth maintenance <span aria-hidden="true">↘</span></a>
+      </nav>
+    </section>
+
+    <div class="wrap screenshot-list">
+      <article class="screenshot-row" id="overview">
+        <div>
+          <h2>Simulator overview</h2>
+          <p>The overview shows whether the control session is established and whether the source is reporting fresh data. Simulator snapshots expire after two seconds.</p>
+        </div>
+        <figure class="console-preview">
+          <a href="../assets/portal-overview.webp">
+            <img src="../assets/portal-overview.webp" width="1120" height="330" alt="Omega overview with the host-sim source, an established session, and a live VLEO prediction">
+          </a>
+          <figcaption>Overview · <a href="../assets/portal-overview.webp">Full-size screenshot <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+      </article>
+      <article class="screenshot-row" id="link">
+        <div>
+          <h2>C2 link diagnostics</h2>
+          <p>The command and control view shows link quality, received signal strength (RSSI), signal-to-noise ratio, packet loss, and control channel values from simulated transports.</p>
+        </div>
+        <figure class="console-preview">
+          <a href="../assets/portal-link.webp">
+            <img src="../assets/portal-link.webp" width="1120" height="440" loading="lazy" alt="Omega C2 and Edge dashboard with link quality, packet loss, RSSI, and control channel panels from the host simulator">
+          </a>
+          <figcaption>C2 / Edge · <a href="../assets/portal-link.webp">Full-size screenshot <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+      </article>
+      <article class="screenshot-row" id="vleo">
+        <div>
+          <h2>Doppler prediction</h2>
+          <p>The very low Earth orbit (VLEO) view shows ground-side Doppler, elevation, range, and range rate from a simulated circular pass.</p>
+        </div>
+        <figure class="console-preview">
+          <a href="../assets/portal-vleo.webp">
+            <img src="../assets/portal-vleo.webp" width="1120" height="455" loading="lazy" alt="Omega VLEO portal showing simulated elevation, range, range rate, and Doppler frequency">
+          </a>
+          <figcaption>VLEO · <a href="../assets/portal-vleo.webp">Full-size screenshot <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+      </article>
+      <article class="screenshot-row" id="ble">
+        <div>
+          <h2>Bluetooth maintenance</h2>
+          <p>The BLE page lets compatible Chrome browsers on desktop or Android connect to a supported Omega radio, read local telemetry and upload firmware. The screenshot shows the interface before a device is connected.</p>
+        </div>
+        <figure class="console-preview">
+          <a href="../assets/portal-ble.webp">
+            <img src="../assets/portal-ble.webp" width="1120" height="275" loading="lazy" alt="Omega Bluetooth maintenance interface before pairing, with telemetry and firmware upload controls">
+          </a>
+          <figcaption>BLE · <a href="../assets/portal-ble.webp">Full-size screenshot <span aria-hidden="true">↗</span></a></figcaption>
+        </figure>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Contact Akita Labs</h2>
+        <p>Tell us about your vehicle platform, hardware, or integration plans.</p>
+        <a class="button primary" href="mailto:info@akitalabs.ca?subject=Omega%20project%20enquiry">Email Akita Labs <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="contact-details">
+        <a class="footer-company" href="https://akitalabs.ca/">Akita Labs Inc. <span aria-hidden="true">↗</span></a>
+        <address>4551 Zimmerman Avenue<br>Niagara Falls, ON, Canada</address>
+        <a href="mailto:info@akitalabs.ca">info@akitalabs.ca</a>
+        <a href="https://akitalabs.ca/">akitalabs.ca</a>
+      </div>
+    </div>
+    <div class="wrap footer-bar">
+      <a href="../" class="wordmark">
+        <img src="../assets/omega-mark.svg" width="48" height="48" alt="">
+        <span>Omega</span>
+      </a>
+      <nav aria-label="Footer navigation">
+        <a href="../#system">System</a>
+        <a href="../hardware/">Hardware</a>
+        <a href="../mission-portal/">Mission portal</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

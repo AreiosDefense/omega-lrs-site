@@ -53,12 +53,20 @@
         <p class="lead">Explore the browser interface for Omega link diagnostics, host-simulated Doppler predictions, and Bluetooth maintenance on supported radios.</p>
         <a class="button primary" href="#overview">View the screenshots <span aria-hidden="true">↓</span></a>
       </div>
-      <nav class="portal-index" aria-label="Screenshot sections">
+      <nav class="portal-index" aria-label="Mission portal sections">
+        <a href="#compatibility">Host compatibility <span aria-hidden="true">↘</span></a>
         <a href="#overview">Simulator overview <span aria-hidden="true">↘</span></a>
         <a href="#link">C2 link diagnostics <span aria-hidden="true">↘</span></a>
         <a href="#vleo">Doppler prediction <span aria-hidden="true">↘</span></a>
         <a href="#ble">Bluetooth maintenance <span aria-hidden="true">↘</span></a>
       </nav>
+    </section>
+
+    <section class="wrap section" id="compatibility" aria-labelledby="compatibility-title">
+      <div class="section-heading split-heading">
+        <h2 id="compatibility-title">Host compatibility</h2>
+        <p>The portal server and simulator bridge passed on Debian 12, Red Hat UBI 9, Rocky Linux 9, FreeBSD 15.2, OpenBSD 8.0 and NetBSD 11.1 on <time datetime="2026-12-13">December 13, 2026</time>.</p>
+      </div>
     </section>
 
     <div class="wrap screenshot-list">
@@ -101,7 +109,7 @@
       <article class="screenshot-row" id="ble">
         <div>
           <h2>Bluetooth maintenance</h2>
-          <p>The BLE page lets compatible Chrome browsers on desktop or Android connect to a supported Omega radio, read local telemetry and upload firmware. The screenshot shows the interface before a device is connected.</p>
+          <p>To read telemetry or update firmware on a supported Omega radio, open the portal over HTTPS or on localhost with a browser that exposes Web Bluetooth and a compatible BLE adapter.</p>
         </div>
         <figure class="console-preview">
           <a href="../assets/portal-ble.webp">

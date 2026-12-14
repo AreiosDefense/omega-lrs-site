@@ -8,7 +8,7 @@ The supported SX127x radio link provides authenticated control and two-way telem
 
 - [System overview](https://areiosdefense.github.io/omega-lrs-site/): How the radio link, control channels and telemetry fit together.
 - [Hardware and firmware](https://areiosdefense.github.io/omega-lrs-site/hardware/): Supported radio families, development targets and controller interfaces.
-- [Mission portal](https://areiosdefense.github.io/omega-lrs-site/mission-portal/): Captures of the simulator overview, link diagnostics, Doppler view and Bluetooth maintenance screen.
+- [Mission portal](https://areiosdefense.github.io/omega-lrs-site/mission-portal/): Verified Linux and BSD environments, simulated link diagnostics, Doppler predictions and Bluetooth maintenance requirements.
 
 ## Contact
 
